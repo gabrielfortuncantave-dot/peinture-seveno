@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact et devis gratuit | Anthony Seveno Peinture, Crac'h (56)</title>
+<meta name="description" content="Demandez un devis gratuit à Anthony Seveno Peinture, 38 rue de Bretagne à Crac'h. Téléphone 02 97 24 55 79. Du lundi au vendredi, de 8h à 19h.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f1626">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a2540'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-style='italic' font-size='34' text-anchor='middle' fill='%23c9a26b'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Accueil</a> / Contact</p>
+    <p class="eyebrow">Nous contacter</p>
+    <h1>Votre devis <em>gratuit.</em></h1>
+    <p class="lead">Décrivez votre projet en deux minutes. Nous revenons vers vous dès que possible. Vous préférez le téléphone ? Appelez le <a href="tel:+33297245579" style="color:var(--tan)">02 97 24 55 79</a>.</p>
+  </div>
+</section>
+
+<section class="plaster pad" style="padding-top:clamp(40px,6vw,70px)">
+  <div class="wrap contact-grid">
+    <div>
+      <!-- Formulaire de démonstration : rien n'est envoyé. À brancher sur la boîte mail de l'entreprise à la mise en ligne. -->
+      <form class="form-card" id="quote" novalidate>
+        <fieldset>
+          <h3><small>Étape 1</small>Quels travaux ?</h3>
+          <div class="chips">
+            <label class="pick"><input type="checkbox" name="travaux" value="Peinture intérieure"><span>Peinture intérieure</span></label>
+            <label class="pick"><input type="checkbox" name="travaux" value="Peinture extérieure"><span>Peinture extérieure</span></label>
+            <label class="pick"><input type="checkbox" name="travaux" value="Ravalement de façade"><span>Ravalement de façade</span></label>
+            <label class="pick"><input type="checkbox" name="travaux" value="Papier peint"><span>Papier peint</span></label>
+            <label class="pick"><input type="checkbox" name="travaux" value="Revêtement de sol"><span>Revêtement de sol</span></label>
+            <label class="pick"><input type="checkbox" name="travaux" value="Traitement de toiture"><span>Traitement de toiture</span></label>
+            <label class="pick"><input type="checkbox" name="travaux" value="Conseil décoration"><span>Conseil décoration</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <h3><small>Étape 2</small>Votre projet</h3>
+          <div class="chips">
+            <label class="pick"><input type="radio" name="projet" value="Rénovation"><span>Rénovation</span></label>
+            <label class="pick"><input type="radio" name="projet" value="Neuf"><span>Neuf</span></label>
+          </div>
+          <div class="fields" style="margin-top:6px">
+            <div class="field"><label for="q-commune">Commune du chantier</label><input id="q-commune" name="commune" type="text" autocomplete="address-level2" placeholder="Auray, Crac'h, Brec'h..."></div>
+            <div class="field"><label for="q-periode">Période souhaitée</label><select id="q-periode" name="periode"><option value="">À préciser</option><option>Dès que possible</option><option>Dans 1 à 3 mois</option><option>Dans 3 à 6 mois</option><option>Plus tard, je me renseigne</option></select></div>
+            <div class="field full"><label for="q-surface">Surface approximative</label><input id="q-surface" name="surface" type="text" placeholder="Par exemple : 45 m² de murs"><span class="fine">Vous ne la connaissez pas ? <a href="prestations.html#surface" style="text-decoration:underline">Calculez-la ici</a>.</span></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <h3><small>Étape 3</small>Vos coordonnées</h3>
+          <div class="fields">
+            <div class="field"><label for="q-nom">Nom *</label><input id="q-nom" name="nom" type="text" autocomplete="name" required><span class="err">Indiquez votre nom.</span></div>
+            <div class="field"><label for="q-tel">Téléphone *</label><input id="q-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required><span class="err">Indiquez un numéro à 10 chiffres.</span></div>
+            <div class="field full"><label for="q-email">E-mail *</label><input id="q-email" name="email" type="email" autocomplete="email" required><span class="err">Indiquez une adresse e-mail valide.</span></div>
+            <div class="field full"><label for="q-message">Message *</label><textarea id="q-message" name="message" required placeholder="Décrivez votre projet : pièces, état des murs, façade, délais..."></textarea><span class="err">Décrivez votre projet en quelques mots.</span></div>
+          </div>
+          <label class="consent"><input type="checkbox" id="consent"><span>J'accepte les conditions particulières ci-dessous. **</span></label>
+          <span class="fine" id="consent-err" style="display:none;color:#a3302a">Merci de cocher cette case pour envoyer votre demande.</span>
+        </fieldset>
+        <button class="btn btn-navy" type="submit" style="width:max-content">Envoyer ma demande <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+        <p class="fine">* Champs obligatoires.<br>** Les données personnelles communiquées sont nécessaires aux fins de vous contacter. Elles sont destinées à Anthony Seveno et ses sous-traitants. Vous disposez de droits d'accès, de rectification, d'effacement, de portabilité, de limitation, d'opposition, de retrait de votre consentement à tout moment et du droit d'introduire une réclamation auprès d'une autorité de contrôle, ainsi que d'organiser le sort de vos données post-mortem. Vous pouvez exercer ces droits par voie postale à l'adresse 38 rue de Bretagne, 56950 Crac'h, ou par courrier électronique à l'adresse anthony.seveno@orange.fr. Un justificatif d'identité pourra vous être demandé. Nous conservons vos données pendant la période de prise de contact puis pendant la durée de prescription légale aux fins probatoires et de gestion des contentieux.</p>
+      </form>
+      <div class="ok-panel" id="ok" role="status">
+        <p class="eyebrow">Démonstration</p>
+        <h2>Merci, votre demande <em>est prête.</em></h2>
+        <p>Sur cette maquette, rien n'est envoyé. Sur le site en ligne, ce message arriverait directement dans la boîte mail de l'entreprise :</p>
+        <pre id="ok-text"></pre>
+        <a class="btn btn-tan" href="tel:+33297245579" style="width:max-content">Appeler le 02 97 24 55 79</a>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="info">
+        <span class="badge" data-open></span>
+        <a class="big" href="tel:+33297245579">02 97 24 55 79</a>
+        <dl>
+          <div><dt>Portable</dt><dd><a href="tel:+33682619863">06 82 61 98 63</a></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:anthony.seveno@orange.fr">anthony.seveno@orange.fr</a></dd></div>
+          <div><dt>Adresse</dt><dd>38 rue de Bretagne<br>56950 Crac'h</dd></div>
+          <div><dt>Moyens de paiement</dt><dd>Chèques bancaires, virements bancaires</dd></div>
+        </dl>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=38+rue+de+Bretagne+56950+Crach" target="_blank" rel="noopener" style="width:max-content">Itinéraire</a>
+      </div>
+      <div class="card">
+        <h3>Horaires</h3>
+        <!-- CONFIRM: horaires du site actuel. La fiche Google indique lun-mar 8h-17h, mer 8h-12h, jeu-ven 8h-12h et 14h-17h. -->
+        <table class="hours">
+          <tr data-day="1"><td>Lundi</td><td>8h à 19h</td></tr>
+          <tr data-day="2"><td>Mardi</td><td>8h à 19h</td></tr>
+          <tr data-day="3"><td>Mercredi</td><td>8h à 19h</td></tr>
+          <tr data-day="4"><td>Jeudi</td><td>8h à 19h</td></tr>
+          <tr data-day="5"><td>Vendredi</td><td>8h à 19h</td></tr>
+          <tr data-day="6"><td>Samedi</td><td>Fermé</td></tr>
+          <tr data-day="0"><td>Dimanche</td><td>Fermé</td></tr>
+        </table>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="light pad">
+  <div class="wrap zone-grid">
+    <div style="display:grid;gap:22px">
+      <p class="eyebrow rv">Retrouvez-nous</p>
+      <h2 class="rv">Zone <em>d'intervention.</em></h2>
+      <p class="rv" style="color:var(--muted)">L'entreprise Anthony Seveno est installée à Crac'h, dans le Morbihan, vers Auray. Nous intervenons dans un rayon de 50 km alentour pour le ravalement de façade, la peinture intérieure, la pose de revêtements de sols et de murs.</p>
+      <figure class="rv" style="border-radius:var(--r);overflow:hidden"><img src="img/devanture.webp" alt="Le local Anthony Seveno Peinture à Crac'h" width="1600" height="900" loading="lazy"></figure>
+    </div>
+    <div class="map rv d1" id="map" data-theme="light_all" role="img" aria-label="Carte : rayon de 50 km autour de Crac'h"></div>
+  </div>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
